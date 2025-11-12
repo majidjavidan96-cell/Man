@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>جدول لیگ آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>جدول لیگ آنلاین</h1>
+    <div class="small">سیستم امتیاز: برد = 3 | مساوی = 1 | باخت = 0</div>
+
+    <div id="tableContainer" class="card" style="margin-top:12px"></div>
+
+    <div class="card" style="margin-top:12px">
+      <h3>ثبت نتیجه بازی</h3>
+      <div class="controls">
+        <select id="homeSelect"></select>
+        <input type="number" id="homeGoals" min="0" value="0" style="width:80px" />
+        <div class="small" style="align-self:center">—</div>
+        <input type="number" id="awayGoals" min="0" value="0" style="width:80px" />
+        <select id="awaySelect"></select>
+        <button id="addResult">ثبت نتیجه</button>
+        <button id="resetBtn" class="secondary">بازنشانی نمونه</button>
+      </div>
+      <div class="small" style="margin-top:8px">فهرست بازی‌ها (آخرین ثبت در بالا)</div>
+      <ol id="matchesList" style="margin-top:8px"></ol>
+    </div>
+
+    <footer>جدول لیگ آنلاین با HTML + JavaScript (ساخته شده توسط Majid)</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
